@@ -1,0 +1,2 @@
+rm_vehicle_perception/Vehicle[] vehicles
+builtin_interfaces/Time stamp
